@@ -1145,7 +1145,7 @@ Always set it with `setq-local'.")
 (use-package highlight-indent-guides
   :config (setq highlight-indent-guides-method 'character))
 
-;; sudo pacman -Syu taplo-cli
+;; sudo pacman -Syu tombi
 (use-package toml-ts-mode
   :init (ensure-treesit '(toml "https://github.com/tree-sitter/tree-sitter-toml"))
   :mode "\\.toml\\'"
